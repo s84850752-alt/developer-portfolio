@@ -1,6 +1,6 @@
 # Neha Yadav — Developer Portfolio
 
-> BCA Cyber Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+> BCA Cyber Student | K.R. Mangalam University, Gurugram | Batch 2026-29
 
 ---
 
